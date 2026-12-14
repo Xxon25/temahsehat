@@ -169,10 +169,10 @@ export default function AuthPortal({
             </div>
             <div>
               <span className="text-xl font-black tracking-tight text-slate-900">
-                Teman<span className="text-pink-600">Sehat</span>
+                SS by <span className="text-pink-600">lia</span>
               </span>
               <p className="hidden sm:block text-[11px] text-slate-500 font-medium -mt-0.5">
-                Layanan Bimbingan Konseling & Psikoedukasi Ramah Remaja
+                SafeSpace – Ruang aman untuk bercerita.
               </p>
             </div>
           </div>
@@ -364,7 +364,7 @@ export default function AuthPortal({
                         required
                         value={loginEmail}
                         onChange={(e) => setLoginEmail(e.target.value)}
-                        placeholder="contoh: nama@sekolah.id atau gurubk@temansehat.id"
+                        placeholder="contoh: nama@sekolah.id atau gurubk@ssbylia.id"
                         className="w-full pl-10 pr-4 py-2.5 rounded-xl border border-pink-200 focus:border-pink-500 focus:ring-2 focus:ring-pink-500/20 outline-none text-sm"
                       />
                     </div>
@@ -408,7 +408,7 @@ export default function AuthPortal({
                   >
                     {loading ? "Memverifikasi Akun..." : (
                       <>
-                        <span>Masuk ke TemanSehat</span>
+                        <span>Masuk ke SS by lia</span>
                         <ArrowRight className="w-4 h-4" />
                       </>
                     )}
@@ -571,9 +571,9 @@ export default function AuthPortal({
       <footer className="border-t border-pink-100 bg-white/95 py-5 px-6 text-xs text-slate-500">
         <div className="max-w-7xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-3">
           <div className="flex items-center gap-2">
-            <span className="font-extrabold text-slate-800">TemanSehat</span>
+            <span className="font-extrabold text-slate-800">SS by lia</span>
             <span>—</span>
-            <span>Layanan Bimbingan Konseling & Psikoedukasi Ramah Remaja Sekolah</span>
+            <span>SafeSpace – Ruang aman untuk bercerita.</span>
           </div>
           <div className="flex items-center gap-4 text-[11px] font-semibold text-slate-600">
             <span className="flex items-center gap-1 text-emerald-700">

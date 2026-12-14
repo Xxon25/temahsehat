@@ -322,7 +322,7 @@ export default function TeacherAndAdminViews({
         ) : (
           <div className="bg-white rounded-3xl border border-pink-200/80 p-6 shadow-sm space-y-4">
             <h2 className="text-lg font-extrabold text-slate-900">
-              👥 Daftar Siswa Terdaftar di TemanSehat
+              👥 Daftar Siswa Terdaftar di SS by lia
             </h2>
             <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
               {siswaProfiles.map((s) => (
@@ -427,7 +427,7 @@ export default function TeacherAndAdminViews({
               Superuser Access • Full System Control
             </div>
             <h1 className="text-2xl sm:text-3xl font-extrabold">
-              Pusat Kontrol Administrator TemanSehat 🌸🌿
+              Pusat Kontrol Administrator SS by lia 🌸🌿
             </h1>
             <p className="text-pink-50 text-sm mt-1">
               Kendali penuh atas seluruh akun pengguna, promosi Role (Siswa / Guru BK / Admin),

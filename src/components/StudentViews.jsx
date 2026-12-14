@@ -793,7 +793,7 @@ export default function StudentViews({
           <div className="bg-gradient-to-r from-pink-500 via-rose-500 to-emerald-500 p-6 sm:p-8 text-white flex flex-col sm:flex-row sm:items-center justify-between gap-4">
             <div>
               <div className="text-xs font-extrabold uppercase tracking-widest text-pink-100">
-                TEMANSEHAT • PANDUAN SAKU PERTEMANAN REMAJA
+                SAFESPACE • PANDUAN SAKU PERTEMANAN REMAJA
               </div>
               <h2 className="text-3xl font-extrabold mt-1">KARTU PRINSIP S-E-H-A-T</h2>
               <p className="text-pink-50 text-sm mt-1">
@@ -1204,7 +1204,7 @@ export default function StudentViews({
           </h1>
           <p className="text-sm text-slate-500 mt-1">
             Sampaikan usulan pengembangan modul atau laporkan kendala teknis kepada Administrator
-            TemanSehat.
+            SS by lia.
           </p>
         </div>
 

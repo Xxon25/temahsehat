@@ -1,9 +1,9 @@
 import "./globals.css";
 
 export const metadata = {
-  title: "TemanSehat — Platform Edukasi Pertemanan Remaja & Bimbingan Konseling Digital",
+  title: "SS by lia — SafeSpace, Ruang Aman untuk Bercerita",
   description:
-    "Platform edukasi psikoedukasi pertemanan sehat remaja SMA/SMK dan sistem informasi pelayanan Bimbingan Konseling (BK) terintegrasi Supabase.",
+    "SafeSpace – Ruang aman untuk bercerita. Platform psikoedukasi pertemanan sehat remaja SMA/SMK dengan sistem Bimbingan Konseling (BK) terintegrasi.",
 };
 
 export default function RootLayout({ children }) {

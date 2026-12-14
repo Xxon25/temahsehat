@@ -398,12 +398,12 @@ export default function TemanSehatApp() {
     if (!user) return [];
 
     const studentMenus = [
-      { id: "beranda", label: "Dashboard Siswa", icon: LayoutDashboard },
-      { id: "modul", label: "Modul SEHAT", icon: BookOpen },
+      { id: "beranda", label: "Beranda", icon: LayoutDashboard },
+      { id: "modul", label: "Modul Belajar", icon: BookOpen },
       { id: "latihan", label: "Simulasi Kasus", icon: Lightbulb },
       { id: "kartu", label: "Kartu Pedoman", icon: CreditCard },
       { id: "jurnal", label: "Jurnal Refleksi", icon: PenTool },
-      { id: "bantuan", label: "Konseling Guru BK", icon: HeartHandshake },
+      { id: "bantuan", label: "Konseling BK", icon: HeartHandshake },
       { id: "pengaduan", label: "Kotak Aspirasi", icon: MessageSquareWarning }
     ];
 
@@ -412,7 +412,7 @@ export default function TemanSehatApp() {
     if (user.role === "guru") {
       return [
         { id: "guru", label: "Portal Guru BK", icon: GraduationCap },
-        { id: "modul", label: "Materi Modul SEHAT", icon: BookOpen },
+        { id: "modul", label: "Materi Modul", icon: BookOpen },
         { id: "latihan", label: "Simulasi Kasus", icon: Lightbulb },
         { id: "kartu", label: "Kartu Pedoman", icon: CreditCard },
         { id: "pengaduan", label: "Masukan ke Admin", icon: MessageSquareWarning }
@@ -420,10 +420,10 @@ export default function TemanSehatApp() {
     }
 
     return [
-      { id: "admin", label: "Pusat Kontrol Admin", icon: ShieldCheck },
+      { id: "admin", label: "Kontrol Admin", icon: ShieldCheck },
       { id: "guru", label: "Portal Guru BK", icon: GraduationCap },
       { id: "beranda", label: "Pratinjau Siswa", icon: LayoutDashboard },
-      { id: "modul", label: "Modul SEHAT", icon: BookOpen },
+      { id: "modul", label: "Modul Belajar", icon: BookOpen },
       { id: "latihan", label: "Simulasi Kasus", icon: Lightbulb },
       { id: "kartu", label: "Kartu Pedoman", icon: CreditCard },
       { id: "bantuan", label: "Form Konseling", icon: HeartHandshake }
@@ -452,9 +452,12 @@ export default function TemanSehatApp() {
                 <div className="w-9 h-9 rounded-xl bg-gradient-to-tr from-pink-500 to-emerald-500 flex items-center justify-center text-white shadow-sm">
                   <HeartHandshake className="w-5 h-5" />
                 </div>
-                <span className="text-lg font-extrabold text-slate-900">
-                  Teman<span className="text-pink-600">Sehat</span>
-                </span>
+                <div>
+                  <span className="text-lg font-extrabold text-slate-900">
+                    SS by <span className="text-pink-600">lia</span>
+                  </span>
+                  <p className="text-[10px] text-slate-400 font-medium -mt-0.5 leading-tight">SafeSpace – Ruang aman untuk bercerita.</p>
+                </div>
               </div>
               <span
                 className={`px-2.5 py-0.5 rounded-full text-[11px] font-extrabold uppercase ${
@@ -486,7 +489,7 @@ export default function TemanSehatApp() {
             {/* NAVIGATION ITEMS */}
             <nav className="flex-1 px-4 py-4 space-y-1 overflow-y-auto">
               <div className="px-3 pb-2 text-[11px] font-extrabold uppercase tracking-wider text-slate-400">
-                Menu Navigasi
+                SafeSpace
               </div>
               {navMenus.map((item) => {
                 const Icon = item.icon;
@@ -548,7 +551,7 @@ export default function TemanSehatApp() {
                   <HeartHandshake className="w-5 h-5" />
                 </div>
                 <span className="font-extrabold text-lg text-slate-900">
-                  Teman<span className="text-pink-600">Sehat</span>
+                  SS by <span className="text-pink-600">lia</span>
                 </span>
               </div>
 
